@@ -98,7 +98,7 @@ msgid "Update failed"
 msgstr "ଅଦ୍ୟତନ କରନ୍ତୁ |"
 
 msgid "Updated on {}"
-msgstr "{On ରେ ଅଦ୍ୟତନ କରାଯାଇଛି"
+msgstr ""
 
 msgid "Updating bouquets"
 msgstr "ପୁଷ୍ପଗୁଚ୍ଛ ଅଦ୍ୟତନ କରିବା |"

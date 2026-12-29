@@ -43,7 +43,7 @@ msgid "Downloading..."
 msgstr "Download in corso..."
 
 msgid "Exit"
-msgstr "Uscita"
+msgstr "Esci"
 
 msgid "Failed"
 msgstr "Fallito"

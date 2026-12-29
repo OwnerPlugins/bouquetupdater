@@ -98,7 +98,7 @@ msgid "Update failed"
 msgstr "Täzelen"
 
 msgid "Updated on {}"
-msgstr "{On täzelendi"
+msgstr ""
 
 msgid "Updating bouquets"
 msgstr "Buketleri täzelemek"

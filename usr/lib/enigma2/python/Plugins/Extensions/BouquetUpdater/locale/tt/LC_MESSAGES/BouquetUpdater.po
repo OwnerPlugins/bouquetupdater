@@ -98,7 +98,7 @@ msgid "Update failed"
 msgstr "Яңарту"
 
 msgid "Updated on {}"
-msgstr "{On яңартылды"
+msgstr ""
 
 msgid "Updating bouquets"
 msgstr "Букетларны яңарту"
