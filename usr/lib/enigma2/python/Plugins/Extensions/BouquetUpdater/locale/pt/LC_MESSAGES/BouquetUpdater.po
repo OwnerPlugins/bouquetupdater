@@ -43,7 +43,7 @@ msgid "Downloading..."
 msgstr "Baixando..."
 
 msgid "Exit"
-msgstr "Saída"
+msgstr "Sair"
 
 msgid "Failed"
 msgstr "Fracassado"
@@ -71,7 +71,7 @@ msgid "Processing channels..."
 msgstr "Recarregando lista de canais..."
 
 msgid "Save"
-msgstr "Salvar"
+msgstr "Guardar"
 
 msgid "Settings saved."
 msgstr "Configurações salvas."

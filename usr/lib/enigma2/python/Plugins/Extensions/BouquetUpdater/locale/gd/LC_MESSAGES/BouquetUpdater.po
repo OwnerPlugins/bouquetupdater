@@ -48,7 +48,7 @@ msgid "Failed"
 msgstr "Dh'fhàillig"
 
 msgid "Global progress: {}/{}"
-msgstr "Adhartas cruinneil: {}/}"
+msgstr ""
 
 msgid "Initializing..."
 msgstr "A' tòiseachadh..."

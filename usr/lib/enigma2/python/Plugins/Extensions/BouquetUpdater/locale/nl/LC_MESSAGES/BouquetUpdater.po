@@ -43,7 +43,7 @@ msgid "Downloading..."
 msgstr "Downloaden..."
 
 msgid "Exit"
-msgstr "Uitgang"
+msgstr "Afsluiten"
 
 msgid "Failed"
 msgstr "Mislukt"
@@ -71,7 +71,7 @@ msgid "Processing channels..."
 msgstr "Zenderlijst opnieuw laden..."
 
 msgid "Save"
-msgstr "Redden"
+msgstr "Opslaan"
 
 msgid "Settings saved."
 msgstr "Instellingen opgeslagen."

@@ -48,7 +48,7 @@ msgid "Failed"
 msgstr "Wedi methu"
 
 msgid "Global progress: {}/{}"
-msgstr "Cynnydd byd-eang: {/}"
+msgstr ""
 
 msgid "Initializing..."
 msgstr "Wrthi'n cychwyn..."
